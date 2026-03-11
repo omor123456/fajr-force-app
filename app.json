@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Fajr Force",
+    "slug": "fajr-force",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#06080f"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Fajr Force needs your location to calculate accurate prayer times for your area.",
+        "NSMotionUsageDescription": "Fajr Force uses motion sensors to detect pushups and exercises."
+      }
+    },
+    "plugins": [
+      "expo-sensors",
+      "expo-location"
+    ]
+  }
+}
