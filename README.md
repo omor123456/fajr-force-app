@@ -1,6 +1,6 @@
 # FAJR FORCE 🕌💪
 
-**An advanced Islamic accountability alarm app with custom physical tasks, prayer tracking, and focus mode.**
+**An advanced accountability alarm app with custom physical tasks, prayer tracking, and focus mode.**
 
 Fajr Force is designed specifically to help Muslims wake up for Fajr and build consistent prayer habits. By requiring physical tasks (like pushups or walking) to dismiss the alarm, it ensures you actually get out of bed. It also features a real-time prayer tracker and focus mode to help you stay on top of your daily Salah.
 
