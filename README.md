@@ -1,4 +1,4 @@
-# FAJR FORCE 🕌💪
+# FAJR FORCE 
 
 **An advanced accountability alarm app with custom physical tasks, prayer tracking, and focus mode.**
 
